@@ -97,7 +97,7 @@
     "express-rate-limit": "^8.4.1",
     "imapflow": "^1.6.6",
     "mailparser": "^3.9.40",
-    "nodemailer": "^10.1.2",
+    "nodemailer": "^10.1.4",
     "zod": "^4.6.6"
   },
   "devDependencies": {
